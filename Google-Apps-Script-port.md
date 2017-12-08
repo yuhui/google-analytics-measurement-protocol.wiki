@@ -4,7 +4,7 @@ This package has been ported to a version that is compatible with Google Apps Sc
 
 ## Naming conventions
 
-JavaScript convention is to use camelCase with variable and function names. So in this library, you would use 'sendPageview' instead of 'send_pageview'.
+JavaScript convention is to use camelCase with variable and function names. So in this library, you would use `sendPageview` instead of `send_pageview`.
 
 ## Function arguments
 
