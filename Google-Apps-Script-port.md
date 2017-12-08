@@ -14,7 +14,7 @@ Since JavaScript does not allow for optional arguments, the functions have been 
 
 ## Adding to your project
 
-1. In your Apps Script project, add this library's project key: M74AHOTSF-3b6lM-0vfnm58tILCH4r83t
+1. In your Apps Script project, add this library's project key: `M74AHOTSF-3b6lM-0vfnm58tILCH4r83t`
 2. (optional) Rename the library name to `GoogleAnalyticsMeasurementProtocol`.
 3. Choose the latest version of the library.
 
@@ -23,7 +23,7 @@ Since JavaScript does not allow for optional arguments, the functions have been 
 ```
 // assuming that you have included the library as "GoogleAnalyticsMeasurementProtocol".
 var params = {
-  propertyId: "UA-12345-6"
+  propertyId: 'UA-12345-6'
 };
 var ga = GoogleAnalyticsMeasurementProtocol.create(params);
 
