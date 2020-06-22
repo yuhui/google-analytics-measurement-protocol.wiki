@@ -14,7 +14,7 @@ Since JavaScript does not allow for optional arguments, the functions have been 
 
 ## Adding to your project
 
-1. In your Apps Script project, add this library's project key: `M74AHOTSF-3b6lM-0vfnm58tILCH4r83t`
+1. In your Apps Script project, add this library's script ID: `1B93txRHrrgbzqNvDWrYe6UnEa8rbb4NULjdjKGKZAF3Ksa7wA3ZriR-c` (or project key: `M74AHOTSF-3b6lM-0vfnm58tILCH4r83t`).
 2. (optional) Rename the library name to `GoogleAnalyticsMeasurementProtocol`.
 3. Choose the latest version of the library.
 
